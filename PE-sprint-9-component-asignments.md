@@ -37,7 +37,9 @@ The switch button is implemented using an `input='checkbox'` element with an add
 ## menu
 The menu employs an input='checkbox' element linked to two label elements. one within the menu and another above it serving as a menu button. the menu it self is positioned 'fixed' on the left, the menu is a nav element that can be toggled using the checkbox's state. Thanks to the widespread support for its components, the menu functions seamlessly across all devices.
 
-the only thing that i did not manage to finish on time is that the label for the button appears to spread across the entire width of the screen.
+some things i did not manage to finish on time is 
+* that the label for the button appears to spread across the entire width of the screen.
+* the menu button can not be reached via tabbing.
 
 > https://christoph3r3w.github.io/progressive-enhancement/menu.html
 
