@@ -7,11 +7,13 @@ Due to us being taught that we need to start with the contents of the website `H
 
 > CSS and javascript disabled 
 
-![Untitled video](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/f4e5a80f-b69f-47a2-9877-ff25941c7533)
+![Untitled video](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/2f0f0f83-4fb8-4811-9069-9124af8a2599)
+
 
 > CSS and javascript enabled 
 
-![redpers css](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/b660df26-7073-4529-89c5-7caf9c7a0526)
+![redpers css](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/25cd582a-72bf-4c32-aee8-d63e999e74c8)
+
 
 ***
 
